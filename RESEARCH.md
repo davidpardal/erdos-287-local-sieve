@@ -23,3 +23,7 @@ The reviewing GPT-6 agent checked the final smooth-slope version including the c
 - [Catalogue](https://erdosproblemaday.com/board) and [database](https://github.com/teorth/erdosproblems/blob/7525dcb9f1d9f40a42aee188498dee783cf15984/data/problems.yaml).
 - [Local sieve submission](https://erdosproblemaday.com/submission/y4m3gx) and [source](https://github.com/Ecam70/erdos-287-notes/blob/8f914c38f9da3bef7ef2e5e3d830cc94f76865b7/NOTE.md).
 - [Upper bound project](https://github.com/Galuisss/erdos-287-lean), [Chen's preprints](https://github.com/Usernames686/erdos-287-asymptotic-preprint), [lower certificates](https://github.com/jjtripodo-lgtm/erdos287-certificate-extension). These are reports by their authors, not independently audited here.
+
+## Submission
+
+On 2026-12-21 Erdős Problem a Day acknowledged receipt **NQJHWQ** for problem 287 as a partial result. The submission includes the whole argument and check.py inline, with explicit AI disclosure. It is queued for review. The site gives /submission/nqjhwq as a prospective address only if published. No external verdict yet. GitHub integration denied repository and Gist creation. The next publication step is to push main to a dedicated public repository when one becomes available.
