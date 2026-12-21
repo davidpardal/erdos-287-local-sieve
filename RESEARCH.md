@@ -33,3 +33,13 @@ On 2026-12-21 Erdős Problem a Day acknowledged receipt **NQJHWQ** for problem 2
 ## Publication
 
 The submitter created [the public repository](https://github.com/davidpardal/erdos-287-local-sieve) after GitHub denied repository creation to the integration. The repository retains the initial GitHub commit and the local research history. No repeat submission is needed.
+
+## Supplement after the public review
+
+The [supplement](supplement.md) works through the steps left unchecked in the published assessment. A second GPT-6 reader independently examined the argument. We made the upper limit on the number of prescribed omissions explicit and clarified that localization uses the full matrix, including the small rows temporarily dropped for the rank estimate. These details do not change the theorem. No new submission was made.
+
+For the isolation and energy steps it suffices to take $h=\lceil20\log(2r)\rceil$ and $s\ge A^{512r}$. The rank loss is then at most $2700s/2^{20}$ and the energy at least $s^{3/4}$. The size hypothesis does not bound the largest possible denominator of a counterexample.
+
+The finite checks in [supplement_checks.py](supplement_checks.py) cover three rank examples with repeated and distinct fields, conditional product structure, and the injection for fixed starts. The output in [supplement_results.txt](supplement_results.txt) records lower bounds on the ranks, not their exact values. The proof does not depend on these computations.
+
+The next mathematical question remains whether one can force adjacent omissions for every admissible common start. The present local estimate allows individual exceptional patterns.

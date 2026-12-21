@@ -1,0 +1,13 @@
+pairs [(2609, 53), (2617, 223), (2621, 461)] rows 7847 rank >= 7522 columns examined 7759
+pairs [(2609, 53), (2609, 223), (2617, 461)] rows 7835 rank >= 7510 columns examined 7901
+pairs [(2609, 53), (2609, 223), (2609, 461)] rows 7827 rank >= 7502 columns examined 8181
+width exteriors multi_block_exteriors distinct_outputs_summed_over_starts
+6 4 0 28
+7 16 0 40
+8 48 0 84
+9 128 0 116
+10 274 8 228
+11 562 32 344
+12 1137 96 628
+13 2220 256 912
+14 4033 592 1552
