@@ -10,6 +10,10 @@ $$
 
 for all sufficiently large $s$. This strengthens the local estimate in [Ecam70's note](https://github.com/Ecam70/erdos-287-notes/blob/8f914c38f9da3bef7ef2e5e3d830cc94f76865b7/NOTE.md). The argument uses affine substitutions to isolate a pole in a Fourier character, then compares growing moments with an independent model. It does **not** settle [the original problem](https://erdosproblemaday.com/problem/287). Section 4 explains the distinction from simpler counting bounds for actual integer solutions.
 
+## Published review
+
+[Erdős Problem a Day, submission NQJHWQ](https://erdosproblemaday.com/submission/nqjhwq) published the submission under David Pardal's name on 21 December 2026 and assigned the verdict **PARTIAL**. The site's AI reviewer reproduced the numerical checks and checked the reduction, energy argument and moment comparison. It did not independently verify every step, in particular the rank estimate, localization, coefficient construction, conditional independence and the comparison with genuine integer starts.
+
 ## Reproduction
 
 Run in Bash with Python 3.9 or later and assertions enabled.
@@ -29,4 +33,4 @@ pandoc proof.md -o proof.pdf
 
 ## Disclosure
 
-David Pardal requested the investigation and is the submitter. OpenAI Codex (GPT-6) developed and wrote the argument and ran the experiments. A separate GPT-6 agent reviewed the argument adversarially and contributed improvements, including the choice of slopes. This is an AI-generated research draft awaiting external scrutiny. No human verification, formal verification or priority claim is implied.
+David Pardal requested the investigation and is the submitter. OpenAI Codex (GPT-6) developed and wrote the argument and ran the experiments. A separate GPT-6 agent reviewed the argument adversarially and contributed improvements, including the choice of slopes. This AI-generated research draft remains open to further scrutiny. No human verification, formal verification or priority claim is implied.

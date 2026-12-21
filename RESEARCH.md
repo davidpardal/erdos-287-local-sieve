@@ -6,9 +6,9 @@ For k ≥ 2 and distinct integers 1 < n₁ < … < nₖ with reciprocal sum 1, m
 
 Galuisss/erdos-287-lean and Usernames686/erdos-287-asymptotic-preprint report enormous effective upper thresholds. jjtripodo-lgtm/erdos287-certificate-extension gives lower certificates. No overlap apparent. A direct consecutive forbidden pair using a prime and twice a prime would require unproved prime-pattern estimates.
 
-Next: improve the two-prime modular sieve of Ecam70/erdos-287-notes (submission y4m3gx) to growing moments. Distinct poles prevent direct iteration of affine cancellation.
+Initial goal, now achieved. Improve the two-prime modular sieve of Ecam70/erdos-287-notes (submission y4m3gx) to growing moments. Distinct poles prevent direct iteration of affine cancellation.
 
-Candidate: affine samples ax+b indexed by slope and intercept. Stack incidence rows for each pole and each transformed pole. CRT bounds cross-block Gram energy. A small boundary decomposition of the incidence graph localizes a rank surplus. Pigeonholing bounded integer coefficients isolates one pole. Next: quantify the loss and use centered moments. Adversarial review started.
+Candidate: affine samples ax+b indexed by slope and intercept. Stack incidence rows for each pole and each transformed pole. CRT bounds cross-block Gram energy. A small boundary decomposition of the incidence graph localizes a rank surplus. Pigeonholing bounded integer coefficients isolates one pole. The analysis below quantifies the loss and uses centered moments.
 
 ## Current state
 
@@ -26,4 +26,10 @@ The reviewing GPT-6 agent checked the final smooth-slope version including the c
 
 ## Submission
 
-On 2026-12-21 Erdős Problem a Day acknowledged receipt **NQJHWQ** for problem 287 as a partial result. The submission includes the whole argument and check.py inline, with explicit AI disclosure. It is queued for review. The site gives /submission/nqjhwq as a prospective address only if published. No external verdict yet. GitHub integration denied repository and Gist creation. The next publication step is to push main to a dedicated public repository when one becomes available.
+On 2026-12-21 Erdős Problem a Day acknowledged receipt **NQJHWQ** for problem 287 as a partial result. The submission includes the whole argument and check.py inline, with explicit AI disclosure.
+
+[The public review](https://erdosproblemaday.com/submission/nqjhwq) assigns **PARTIAL**. The site's AI reviewer reproduced the checks and examined the reduction, energy argument and moment comparison, leaving some details of Sections 1, 2 and 4 for further verification. The original paper and code in this repository correspond to the submission. The review does not certify the full proof.
+
+## Publication
+
+The submitter created [the public repository](https://github.com/davidpardal/erdos-287-local-sieve) after GitHub denied repository creation to the integration. The repository retains the initial GitHub commit and the local research history. No repeat submission is needed.
