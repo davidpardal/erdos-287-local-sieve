@@ -1,0 +1,25 @@
+# Erdős 287 — 2026-12-21
+
+Sources: https://erdosproblemaday.com/problem/287 and teorth/erdosproblems at 7525dcb9f1d9f40a42aee188498dee783cf15984. Bloom's site blocked direct access. Discarded 848 and 488 because public repositories report formal resolutions (MacchaCat/erdos848 and Alicienn/erdos-488-lean).
+
+For k ≥ 2 and distinct integers 1 < n₁ < … < nₖ with reciprocal sum 1, must some successive difference be at least 3?
+
+Galuisss/erdos-287-lean and Usernames686/erdos-287-asymptotic-preprint report enormous effective upper thresholds. jjtripodo-lgtm/erdos287-certificate-extension gives lower certificates. No overlap apparent. A direct consecutive forbidden pair using a prime and twice a prime would require unproved prime-pattern estimates.
+
+Next: improve the two-prime modular sieve of Ecam70/erdos-287-notes (submission y4m3gx) to growing moments. Distinct poles prevent direct iteration of affine cancellation.
+
+Candidate: affine samples ax+b indexed by slope and intercept. Stack incidence rows for each pole and each transformed pole. CRT bounds cross-block Gram energy. A small boundary decomposition of the incidence graph localizes a rank surplus. Pigeonholing bounded integer coefficients isolates one pole. Next: quantify the loss and use centered moments. Adversarial review started.
+
+## Current state
+
+A proof of the local theorem is in proof.md. Direct iteration of a two-pole dilation changes the other poles and produces more terms. A single sparse linear combination avoids that problem. All slopes up to A first gave a ball growth cost with logarithm O(rA). Using divisors of a common product of small primes reduces this to O(r log r log log r). Counting images avoids the large coefficient loss of a determinant argument.
+
+The reviewing GPT-6 agent checked the final smooth-slope version including the case of repeated primes and left no mathematical objections. This is internal AI review only. The finite census in results.txt has 123 of 4181 width-18 patterns passing all five tests. This is a sanity check, not a basis for extrapolation.
+
+**Blocker for a complete answer.** Even estimates exponentially small in a sublinear function of s leave exponentially many possible patterns. For genuine integer starts the prime omission argument in section 4 is stronger but has the same limitation. The finite lower and upper results cited above are not used in the proof. A possible next step is to impose simultaneous constraints from prime multiples in successive dyadic bands for a common start, and seek deterministic forced adjacent omissions. The present moment method loses uniformity well before the order needed to exclude every pattern.
+
+## Sources consulted
+
+- [Catalogue](https://erdosproblemaday.com/board) and [database](https://github.com/teorth/erdosproblems/blob/7525dcb9f1d9f40a42aee188498dee783cf15984/data/problems.yaml).
+- [Local sieve submission](https://erdosproblemaday.com/submission/y4m3gx) and [source](https://github.com/Ecam70/erdos-287-notes/blob/8f914c38f9da3bef7ef2e5e3d830cc94f76865b7/NOTE.md).
+- [Upper bound project](https://github.com/Galuisss/erdos-287-lean), [Chen's preprints](https://github.com/Usernames686/erdos-287-asymptotic-preprint), [lower certificates](https://github.com/jjtripodo-lgtm/erdos287-certificate-extension). These are reports by their authors, not independently audited here.
